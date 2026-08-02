@@ -1,0 +1,329 @@
+{
+  "buttons": [
+    {
+      "id": "btn_1cb6f181",
+      "name": "timberborn",
+      "icon": "🚚",
+      "bg_color": "#6366f1",
+      "action": {
+        "type": "steam",
+        "value": "1062090"
+      }
+    },
+    {
+      "id": "btn_8b378f9f",
+      "name": "The Looker",
+      "icon": "🔒",
+      "bg_color": "#3df1cd",
+      "action": {
+        "type": "steam",
+        "value": "1985690"
+      }
+    },
+    {
+      "id": "btn_c96f9196",
+      "name": "Streamdeck",
+      "icon": "📺",
+      "bg_color": "#b9f1f1",
+      "action": {
+        "type": "file",
+        "value": "C:/Users/Alfre/Documents/Antigravity/WebPortal/start_streamdeck.bat"
+      }
+    },
+    {
+      "id": "btn_spotify",
+      "name": "Spotify Playlist",
+      "icon": "🎵",
+      "bg_color": "#1db954",
+      "action": {
+        "type": "spotify",
+        "value": "37i9dQZF1DXcBWIGoYBM5M"
+      }
+    },
+    {
+      "id": "btn_play_pause",
+      "name": "Play / Pause",
+      "icon": "⏯️",
+      "bg_color": "#8b5cf6",
+      "action": {
+        "type": "media",
+        "value": "play_pause"
+      }
+    },
+    {
+      "id": "btn_next_track",
+      "name": "Nächster Titel",
+      "icon": "⏭️",
+      "bg_color": "#ec4899",
+      "action": {
+        "type": "media",
+        "value": "next"
+      }
+    },
+    {
+      "id": "btn_cmd_calc",
+      "name": "Rechner",
+      "icon": "🧮",
+      "bg_color": "#3b82f6",
+      "action": {
+        "type": "cmd",
+        "value": "calc"
+      }
+    },
+    {
+      "id": "btn_5508e69a",
+      "name": "Lauter",
+      "icon": "🔊",
+      "bg_color": "#f10004",
+      "action": {
+        "type": "media",
+        "value": "vol_up"
+      }
+    },
+    {
+      "id": "btn_36521df7",
+      "name": "Leiser",
+      "icon": "🔉",
+      "bg_color": "#a693f1",
+      "action": {
+        "type": "media",
+        "value": "vol_down"
+      }
+    },
+    {
+      "id": "btn_a8d51002",
+      "name": "Lautlos",
+      "icon": "🔈",
+      "bg_color": "#6366f1",
+      "action": {
+        "type": "media",
+        "value": "vol_mute"
+      }
+    },
+    {
+      "id": "btn_b790949c",
+      "name": "Notepad",
+      "icon": "📝",
+      "bg_color": "#55aa00",
+      "action": {
+        "type": "cmd",
+        "value": "Notepad"
+      }
+    },
+    {
+      "id": "btn_883d1dc2",
+      "name": "Insta360",
+      "icon": "🟡",
+      "bg_color": "#eef13b",
+      "action": {
+        "type": "cmd",
+        "value": "C:\\Program Files\\Insta360 Studio\\Insta360 Studio.exe"
+      }
+    },
+    {
+      "id": "btn_a0a32309",
+      "name": "Strg + B",
+      "icon": "✂️",
+      "bg_color": "#14f15a",
+      "action": {
+        "type": "hotkey",
+        "value": {
+          "keys": [
+            "ctrl",
+            "b"
+          ],
+          "mode": "duration",
+          "duration": 0.2
+        }
+      }
+    }
+  ],
+  "pages": {
+    "page_1": {
+      "id": "page_1",
+      "name": "Hauptseite",
+      "buttons": [
+        {
+          "id": "btn_2beed118",
+          "name": "Navigate",
+          "icon": "⚡",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "navigate",
+            "value": "page_2e7f65da"
+          }
+        },
+        {
+          "id": "btn_1cb6f181",
+          "name": "timberborn",
+          "icon": "🚚",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "steam",
+            "value": "1062090"
+          }
+        },
+        {
+          "id": "btn_8b378f9f",
+          "name": "The Looker",
+          "icon": "🔒",
+          "bg_color": "#3df1cd",
+          "action": {
+            "type": "steam",
+            "value": "1985690"
+          }
+        },
+        {
+          "id": "btn_spotify",
+          "name": "Spotify Playlist",
+          "icon": "🎵",
+          "bg_color": "#1db954",
+          "action": {
+            "type": "spotify",
+            "value": "37i9dQZF1DXcBWIGoYBM5M"
+          }
+        },
+        {
+          "id": "btn_play_pause",
+          "name": "Play / Pause",
+          "icon": "⏯️",
+          "bg_color": "#8b5cf6",
+          "action": {
+            "type": "media",
+            "value": "play_pause"
+          }
+        },
+        {
+          "id": "btn_next_track",
+          "name": "Nächster Titel",
+          "icon": "⏭️",
+          "bg_color": "#ec4899",
+          "action": {
+            "type": "media",
+            "value": "next"
+          }
+        },
+        {
+          "id": "btn_cmd_calc",
+          "name": "Rechner",
+          "icon": "🧮",
+          "bg_color": "#3b82f6",
+          "action": {
+            "type": "cmd",
+            "value": "calc"
+          }
+        },
+        {
+          "id": "btn_5508e69a",
+          "name": "Lauter",
+          "icon": "🔊",
+          "bg_color": "#f10004",
+          "action": {
+            "type": "media",
+            "value": "vol_up"
+          }
+        },
+        {
+          "id": "btn_36521df7",
+          "name": "Leiser",
+          "icon": "🔉",
+          "bg_color": "#a693f1",
+          "action": {
+            "type": "media",
+            "value": "vol_down"
+          }
+        },
+        {
+          "id": "btn_a8d51002",
+          "name": "Lautlos",
+          "icon": "🔈",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "media",
+            "value": "vol_mute"
+          }
+        },
+        {
+          "id": "btn_b790949c",
+          "name": "Notepad",
+          "icon": "📝",
+          "bg_color": "#55aa00",
+          "action": {
+            "type": "cmd",
+            "value": "Notepad"
+          }
+        },
+        {
+          "id": "btn_883d1dc2",
+          "name": "Insta360",
+          "icon": "🟡",
+          "bg_color": "#eef13b",
+          "action": {
+            "type": "cmd",
+            "value": "C:\\Program Files\\Insta360 Studio\\Insta360 Studio.exe"
+          }
+        },
+        {
+          "id": "btn_a0a32309",
+          "name": "Strg + B",
+          "icon": "✂️",
+          "bg_color": "#14f15a",
+          "action": {
+            "type": "hotkey",
+            "value": {
+              "keys": [
+                "ctrl",
+                "b"
+              ],
+              "mode": "duration",
+              "duration": 0.2
+            }
+          }
+        }
+      ]
+    },
+    "page_91d3e68b": {
+      "id": "page_91d3e68b",
+      "name": "CapCut",
+      "buttons": [
+        {
+          "id": "btn_03967cad",
+          "name": "Navigate",
+          "icon": "⚡",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "navigate",
+            "value": "page_2e7f65da"
+          }
+        }
+      ]
+    },
+    "page_2e7f65da": {
+      "id": "page_2e7f65da",
+      "name": "Navigate",
+      "buttons": [
+        {
+          "id": "btn_57acf6e8",
+          "name": "Main",
+          "icon": "Main",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "navigate",
+            "value": "page_1"
+          }
+        },
+        {
+          "id": "btn_8fb20579",
+          "name": "CapCut",
+          "icon": "CC",
+          "bg_color": "#6366f1",
+          "action": {
+            "type": "navigate",
+            "value": "page_91d3e68b"
+          }
+        }
+      ]
+    }
+  },
+  "active_page_id": "page_91d3e68b"
+}
